@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; color: #f5f5f5; line-height: 1.6; }
+header { background: #111111; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; }
+.nav { max-width: 1050px; margin: auto; padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.logo { color: #c9a227; font-weight: 800; font-size: 1.2rem; text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; gap: 18px; }
+.links a { color: #f5f5f5; text-decoration: none; }
+.links a:hover { color: #c9a227; }
+.hero { min-height: 430px; padding: 70px 22px; background: linear-gradient(120deg,#171717,#262626); display: flex; align-items: center; justify-content: center; gap: 70px; }
+.hero > div:first-child { max-width: 520px; }
+.eyebrow { color: #c9a227; font-weight: 700; letter-spacing: 2px; }
+h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.05; margin: 8px 0; }
+.hero h2 { color: #d4d4d4; }
+.btn { display: inline-block; background: #c9a227; color: white; text-decoration: none; padding: 11px 18px; border-radius: 8px; margin-top: 12px; }
+.avatar { width: 170px; height: 170px; border-radius: 50%; background: #c9a227; color: white; display: grid; place-items: center; font-size: 3rem; font-weight: 800; box-shadow: 0 15px 35px #c9a22733; }
+.section { padding: 55px 22px; max-width: 1050px; margin: auto; }
+.section h2 { font-size: 2rem; margin-top: 0; }
+.tinted { max-width: none; background: #202020; padding-left: max(22px, calc((100% - 1006px)/2)); padding-right: max(22px, calc((100% - 1006px)/2)); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.card { background: #1b1b1b; padding: 22px; border: 1px solid #e5e7eb; border-radius: 14px; box-shadow: 0 5px 18px #0f172a08; }
+.card h3 { margin-top: 0; color: #c9a227; }
+footer { text-align: center; padding: 22px; background: #f5f5f5; color: #111111; }
+@media (max-width: 650px) { .nav { align-items: flex-start; flex-direction: column; } .links { gap: 12px; } .hero { flex-direction: column-reverse; text-align: center; gap: 25px; } .avatar { width: 120px; height: 120px; font-size: 2rem; } .cards { grid-template-columns: 1fr; } }
