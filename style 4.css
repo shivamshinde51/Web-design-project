@@ -1,0 +1,54 @@
+/* College website - custom styling on top of Bootstrap 5 */
+:root {
+  --navy: #10234b;
+  --blue: #1d4ed8;
+  --red: #e63946;
+  --pale: #f4f7fc;
+  --text: #1d2939;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { color: var(--text); font-family: Arial, Helvetica, sans-serif; }
+.site-nav { background: var(--navy); box-shadow: 0 3px 18px rgba(5, 20, 50, .18); }
+.navbar-brand { letter-spacing: .5px; }
+.navbar-brand span { color: #ff7b84; font-size: .72rem; letter-spacing: 1.5px; margin-left: 5px; }
+.nav-link { font-weight: 600; font-size: .94rem; }
+.nav-link:hover, .nav-link.active { color: #ffb4b9 !important; }
+.hero {
+  min-height: 560px; display: flex; align-items: center; position: relative; overflow: hidden;
+  color: white; background: linear-gradient(115deg, rgba(10, 28, 65, .97), rgba(29, 78, 216, .88));
+}
+.hero-content { position: relative; z-index: 2; padding-top: 80px; padding-bottom: 90px; }
+.eyebrow, .section-label { font-size: .76rem; letter-spacing: 2px; font-weight: 800; color: var(--red); }
+.hero .eyebrow { color: #ffb4b9; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); font-weight: 800; line-height: 1.08; margin: 16px 0; }
+.hero h1 span { color: #ff858e; }
+.hero-location { font-size: 1.1rem; font-weight: 700; }
+.hero-description { color: #dce6ff; max-width: 570px; margin: 18px 0 28px; }
+.hero-decoration { position: absolute; width: 440px; height: 440px; border: 65px solid rgba(255,255,255,.07); border-radius: 50%; right: -90px; bottom: -180px; }
+.section-padding { padding: 88px 0; }
+.section-title { font-weight: 800; color: var(--navy); letter-spacing: -1px; margin: 8px 0 18px; }
+.section-title span { color: var(--blue); }
+.about-panel { background: var(--pale); padding: 38px; border-radius: 18px; border-left: 5px solid var(--red); }
+.about-icon { color: var(--red); font-size: 2rem; margin-bottom: 12px; }
+.about-panel h3, .course-card h3, .feature-card h3, .contact-note h3 { font-weight: 800; color: var(--navy); font-size: 1.15rem; }
+.about-panel p, .course-card p, .feature-card p { color: #667085; margin-bottom: 0; }
+.courses-section { background: var(--pale); }
+.section-heading { max-width: 760px; margin: 0 auto; }
+.course-card { background: white; border: 1px solid #e6ebf3; border-radius: 16px; padding: 25px 22px; box-shadow: 0 8px 24px rgba(16,35,75,.04); transition: transform .2s, box-shadow .2s; }
+.course-card:hover, .feature-card:hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(16,35,75,.10); }
+.course-icon { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 12px; background: #eaf0ff; color: var(--blue); font-weight: 800; margin-bottom: 19px; }
+.course-card:nth-child(even) .course-icon { background: #fff0f1; color: var(--red); }
+.course-tag { display: inline-block; margin-top: 17px; background: #f0f4ff; color: var(--blue); padding: 5px 10px; border-radius: 30px; font-size: .72rem; font-weight: 700; }
+.feature-card { height: 100%; border: 1px solid #e7ebf2; border-radius: 16px; padding: 28px; transition: transform .2s, box-shadow .2s; }
+.feature-symbol { color: var(--red); font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
+.contact-section { background: var(--navy); }
+.contact-note { background: white; padding: 28px; border-radius: 15px; }
+.contact-note p { color: #667085; font-size: .92rem; }
+.site-footer { background: #0a1732; color: #cbd5e1; padding: 22px 0; font-size: .82rem; }
+.site-footer a { color: #ff9aa1; font-weight: 700; text-decoration: none; }
+@media (max-width: 767px) {
+  .hero { min-height: auto; }
+  .hero-content { padding-top: 70px; padding-bottom: 75px; }
+  .section-padding { padding: 65px 0; }
+  .about-panel { padding: 28px; }
+}
